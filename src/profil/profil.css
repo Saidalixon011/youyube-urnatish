@@ -1,0 +1,39 @@
+.profil-container {
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 20px;
+}
+
+.video-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+.video-card {
+  width: 80%;
+  max-width: 800px;
+  background: #111;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.video-card iframe {
+  width: 100%;
+  height: 450px;
+  border-radius: 10px;
+}
+
+.video-card h3 {
+  margin-top: 10px;
+}
+
+.video-card p {
+  font-size: 14px;
+  color: #ccc;
+}

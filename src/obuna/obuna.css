@@ -1,0 +1,27 @@
+.obuna-container {
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+
+.video-box {
+  margin: 20px auto;
+  width: 80%;
+  max-width: 900px;
+}
+
+.video-box iframe {
+  width: 100%;
+  height: 500px;
+  border-radius: 10px;
+}
+
+.obuna-container h3 {
+  margin-top: 15px;
+}
+
+.obuna-container p {
+  color: #ccc;
+  max-width: 800px;
+  margin: 10px auto;
+}

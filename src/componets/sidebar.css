@@ -1,0 +1,79 @@
+.sidebar {
+  width: 100px; /* YouTube uslubida ixchamroq kenglik */
+  min-height: calc(100vh - 56px);
+  padding: 10px 4px;
+  box-sizing: border-box;
+  position: fixed;
+  top: 56px;
+  left: 0;
+  transition: all 0.3s ease;
+  border-right: 1px solid #ccc;
+  font-family: "Roboto", Arial, sans-serif;
+  z-index: 900;
+}
+
+.sidebar.light {
+  background-color: #fff;
+  color: #000;
+  border-right: 1px solid #e5e5e5;
+}
+
+.sidebar.dark {
+  background-color: #0f0f0f;
+  color: #fff;
+  border-right: 1px solid #333;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  margin-bottom: 4px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column; /* Ikonka tepada, matn pastda */
+  align-items: center;
+  justify-content: center;
+  padding: 16px 0;
+  border-radius: 10px;
+  transition: background-color 0.2s;
+}
+
+/* Ikonka uslubi */
+.icon-wrapper {
+  font-size: 26px; /* Ikonka kattaligi */
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+}
+
+/* Matn uslubi */
+.link-text {
+  font-size: 10px; /* Kichikroq matn */
+  font-weight: 400;
+  text-align: center;
+}
+
+.sidebar a:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.sidebar.dark a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Active (Tanlangan) menyu uslubi */
+.sidebar li.active a {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.sidebar.dark li.active a {
+  background-color: rgba(255, 255, 255, 0.15);
+}

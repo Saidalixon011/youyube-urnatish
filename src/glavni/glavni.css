@@ -1,0 +1,241 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", Arial, sans-serif;
+}
+
+body {
+  background-color: #0f0f0f;
+}
+
+/* Asosiy konteyner */
+.glavni {
+  background: #0f0f0f;
+  min-height: 100vh;
+  padding: 20px;
+  color: white;
+  margin-left: 240px; /* Sidebar uchun joy */
+  margin-top: 70px;   /* Navbar uchun joy */
+}
+.category-bar {
+  position: fixed;
+  top: 70px;
+  left: 240px;
+  right: 0;
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  background: #0f0f0f;
+  padding: 12px 20px;
+  z-index: 100;
+}
+
+.category-bar::-webkit-scrollbar {
+  display: none; /* Skrolni yashirish */
+}
+
+.category-bar button {
+  background: #272727;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  font-weight: 500;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.category-bar button:hover {
+  background: #3f3f3f;
+}
+
+.category-bar button.active {
+  background: white;
+  color: black;
+}
+.video-grid {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.video-card {
+  cursor: pointer;
+  width: 100%;
+}
+
+.video-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  object-fit: cover;
+  transition: border-radius 0.2s;
+}
+
+.video-card:hover img {
+  border-radius: 0;
+}
+
+.video-details {
+  margin-top: 12px;
+}
+
+.v-title {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 4px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.v-channel {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* --- VIDEO KO'RISH SAHIFASI (WATCH PAGE) --- */
+
+.watch-page-container {
+  display: flex;
+  margin-left: 240px;
+  margin-top: 70px;
+  padding: 24px;
+  background: #0f0f0f;
+  color: white;
+  min-height: 100vh;
+  gap: 24px;
+}
+
+.watch-main-content {
+  flex: 3;
+}
+
+.video-player-wrapper {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: black;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.video-player-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.video-meta-data h1 {
+  font-size: 20px;
+  margin: 15px 0 10px 0;
+  font-weight: bold;
+}
+
+.meta-actions {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 15px;
+}
+
+.back-btn-modern {
+  background: #272727;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.back-btn-modern:hover {
+  background: #3f3f3f;
+}
+
+.video-desc-text {
+  background: #272727;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #f1f1f1;
+  white-space: pre-wrap;
+}
+
+/* O'ng tomon: Tavsiyalar (Sidebar) */
+.watch-sidebar {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.side-video-card {
+  display: flex;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.side-video-card img {
+  width: 168px;
+  height: 94px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.side-video-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.side-v-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: white;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 4px;
+  line-height: 1.2;
+}
+
+.side-v-channel {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* Responsive (Mobil qurilmalar uchun) */
+@media (max-width: 1100px) {
+  .watch-page-container {
+    flex-direction: column;
+    margin-left: 0;
+    padding: 10px;
+  }
+  
+  .glavni, .category-bar {
+    margin-left: 0;
+  }
+
+  .watch-sidebar {
+    width: 100%;
+  }
+
+  .side-video-card img {
+    width: 120px;
+    height: 68px;
+  }
+}
+
+.loading {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 100px;
+  color: #aaa;
+}
